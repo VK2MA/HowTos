@@ -41,7 +41,9 @@ Go to the **Nomad Network** section
 
 Click on **Open a Nomadnet URL**
 
-Enter `429572a04001a8023bf4c2518e34f95b`
+Enter `9145154fbf485715a880a145a9f50284` and select -> 
+
+This should take you to the **HADARC Reticulum** Nomadnet page which has links to other useful Nomadnet pages
 
 Alternately look for recently seen nodes in the **Announces** list.
 
@@ -68,9 +70,23 @@ This is where Reticulum starts to make sense for Amateurs, using RF to carry the
 
 The simplest place to start is to use an RNode. These use common Microcontroller dev boards with LoRa radios in the ISM band.
 
-I have had good results with the Heltec Wireless Stick Lite which can easily be purchased online.
+I have had good results with the *Heltec Wireless Stick Lite* which can easily be purchased online.
 
-We are using the following settings for LoRa
+We are using the following settings for LoRa:
+
+**915 MHz ISM Band**
+
+Frequency: 928.875 MHz
+Bandwidth: 250 kHz
+Spreading Factor: 9
+Coding Rate: 4/5
+
+**433 MHz ISM Band**
+
+Frequency: 434.500 MHz
+Bandwidth: 250 kHz
+Spreading Factor: 8
+Coding Rate: 4/5
 
 ## What's Next
 
