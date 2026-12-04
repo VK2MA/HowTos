@@ -54,24 +54,26 @@ You can also use DTMF tones.
 
 ### macOS
 
-[Transceive](https://islandmagic.co/transceive)
+[Transceive](https://islandmagic.co/transceive) - Paid
+
+[astar](https://rcludwick.github.io/astar/) - Free
 
 ### Windows
 
-[AllStar Web Transceiver - Microsoft Store](https://apps.microsoft.com/detail/9nk9jn5kcq1d?hl=en-GB&gl=AU)
+[AllStar Web Transceiver - Microsoft Store](https://apps.microsoft.com/detail/9nk9jn5kcq1d?hl=en-GB&gl=AU) - Free
 
-[QSO One - Free client for AllStarLink, EchoLink, IAX Direct, DMR, System Fusion, and M17](https://qso1.net)
+[QSO One - Free client for AllStarLink, EchoLink, IAX Direct, DMR, System Fusion, and M17](https://qso1.net) - Free and Paid
 
 ### iOS
 
-[RepeaterPhone](https://repeaterphone.com/)
+[RepeaterPhone](https://repeaterphone.com/) - Paid
 
-[nostar/DroidStar](https://github.com/nostar/DroidStar)
+[nostar/DroidStar](https://github.com/nostar/DroidStar) - Free
 
 ### Android
-[AllStar Web Transceiver for Android — WT, Direct IAX2, and Node Mode](https://github.com/TerryClaiborne/AllStarWebTransceiver-Android)
+[AllStar Web Transceiver for Android — WT, Direct IAX2, and Node Mode](https://github.com/TerryClaiborne/AllStarWebTransceiver-Android) - Free
 
-[QSO One - Free client for AllStarLink, EchoLink, IAX Direct, DMR, System Fusion, and M17](https://qso1.net)
+[QSO One - Free client for AllStarLink, EchoLink, IAX Direct, DMR, System Fusion, and M17](https://qso1.net) - Free and Paid
 
 ## Building your own AllStar Node
 

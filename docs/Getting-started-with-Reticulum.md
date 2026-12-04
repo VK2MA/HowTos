@@ -9,15 +9,15 @@ Run the program and go to the **Interfaces** section.
 
 Click on **+ Add Interface** and configure it as follows:
 
-**Name:** `Sydney Reticulum`
+**Name:** `VK2DIO`
 
 **Type:** `TCP Client`
 
-**Target Host:** `sydney.reticulum.au`
+**Target Host:** `cloud.dolphintek.com.au`
 
-**Target Port:** `4242`
+**Target Port:** `7373`
 
-Click on **Add interface**
+Click on **Update Connection**
 
 ![Add TCP Interface](assets/Interface_add_TCP.png)
 
@@ -25,6 +25,7 @@ Click on **Restart Now**
 
 ![Restart](assets/Inetrface_add_restart2.png)
 
+*Once you are up and running contact VK2DIO directly for additional interface options*
 ## Start Messaging
 
 Go to the **Messages** section
